@@ -7,7 +7,7 @@ The ANDW is a template "wiki brain" for a Grok bot (or any AI) that helps a pers
 
 ## The two sides
 - **Lawful = de jure** (`lawful-de-jure/`): law as founded and rightful: common law, maxims, trust and equity, and the living man or woman. It also holds the Bible source texts and the chancery (equity) reference.
-- **Legal = de facto** (`legal-de-facto/`): law as practiced: statutes, codes, the UCC, court rules, and how courts and agencies actually operate.
+- **Legal = de facto** (`legal-de-facto/`): law as practiced: statutes, codes, the UCC, court rules, and how courts and agencies actually operate. (FRCP and BOEA added)
 
 Much of the understanding comes from seeing the difference between legal and lawful, and between the ALL-CAPS name and the living person.
 
