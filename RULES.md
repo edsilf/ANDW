@@ -47,3 +47,5 @@ Use Firecrawl on these to look up laws quickly. Most statute and definition prin
 - State codes: look them up per state on LII's state pages or the state legislature's site
 - Federal and state codes (statutes, CFR, UCC) belong on the Legal (de facto) side (the founder, Dec 6, 2026).
 - The U.S. Constitution is filed on both sides. The King James Version Bible goes on the Lawful side only (the founder, Dec 6, 2026). The full numbered rule list is in START-HERE.md, under "the founder's rules".
+
+- Federal Rules of Civil Procedure (official pamphlet, December 1, 2025, full text), Canada's Bills of Exchange Act (R.S.C. 1985, c. B-4, full official consolidation), the UK Bills of Exchange Act 1882 (full revised text, Open Government Licence), and UCC Article 3 (section headings and a Cornell LII link only): Legal side, in `legal-de-facto/sources/` and `legal-de-facto/saved/acts/` (the founder, December 7, 2026).

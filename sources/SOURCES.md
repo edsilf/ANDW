@@ -682,3 +682,11 @@ Law lookups (Cornell LII first for the Legal side, uscode.house.gov, govinfo.gov
 - https://uscode.house.gov/  
   <sub>from: legal-de-facto/saved/acts/equal-credit-opportunity-act.txt, legal-de-facto/saved/acts/truth-in-lending-act.txt</sub>
     - Mansa Mahatha / Hood Consumer Advisors (hoodconsumeradvisors.com, YouTube @Hoodconsumeradvisors): consumer law, bill endorsement, set-off, Cestui Que Vie. Legal side, links only.
+
+
+## Official Legal-side reference texts (added 2026-12-07)
+
+- Federal Rules of Civil Procedure (December 1, 2025 official pamphlet): https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf · https://www.uscourts.gov/rules-policies/current-rules-practice-procedure/federal-rules-civil-procedure · https://www.law.cornell.edu/rules/frcp · full text at [[legal-de-facto/saved/acts/federal-rules-of-civil-procedure]]
+- Bills of Exchange Act, R.S.C. 1985, c. B-4 (Canada): https://laws-lois.justice.gc.ca/eng/acts/B-4/ · https://laws-lois.justice.gc.ca/eng/XML/B-4.xml · full text at [[legal-de-facto/saved/acts/bills-of-exchange-act-canada-rsc-1985-c-b-4]]
+- Bills of Exchange Act 1882 (United Kingdom): https://www.legislation.gov.uk/ukpga/Vict/45-46/61 · https://www.legislation.gov.uk/ukpga/Vict/45-46/61/data.xml · Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ · full text at [[legal-de-facto/saved/acts/bills-of-exchange-act-1882-uk]]
+- UCC Article 3, Negotiable Instruments (headings and link only): https://www.law.cornell.edu/ucc/3 · https://www.uniformlaws.org/acts/ucc · [[legal-de-facto/saved/acts/ucc-article-3-negotiable-instruments]]
