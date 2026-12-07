@@ -3,7 +3,7 @@
 For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot.
 
 ## What this is
-The ANDW is a template "wiki brain" for a Grok bot (or any AI) that helps a person learn American law well enough to represent themselves in court and to know the right legal and lawful words to put on paper. It was framed by the founder, a human being in the United States, with a libertarian, self-reliant goal: practical, plain-spoken answers about what to say, write and file, and in which capacity.
+The ANDW is a template "wiki brain" for a Grok bot (or any AI) that helps a person learn American law and to know the right legal and lawful words and definitions thereof. It was framed by a human being in the United States, with a libertarian, self-reliant goal: practical, plain-spoken answers about what to say, write and file, and in which capacity.
 
 ## The two sides
 - **Lawful = de jure** (`lawful-de-jure/`): law as founded and rightful: common law, maxims, trust and equity, and the living man or woman. It also holds the Bible source texts and the chancery (equity) reference.
