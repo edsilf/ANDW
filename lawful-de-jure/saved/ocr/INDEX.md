@@ -1,0 +1,50 @@
+# Saved item pointers (Lawful side)
+
+For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot.
+
+These are link stubs for screenshots of definitions, statutes, maxim cards and similar items. The screenshots and their text are not included in the public version. Each stub names the item and, where known, a public place to read it.
+
+- [A laborer is worthy of his hire](a-laborer-is-worthy-of-his-hire.md)
+- [A man can give to another no more than he himself has](a-man-can-give-to-another-no-more-than-he-himself-has.md)
+- [A man may not with impunity infringe upon another mans rights](a-man-may-not-with-impunity-infringe-upon-another-mans-rights.md)
+- [A matter must be expressed to be resolved](a-matter-must-be-expressed-to-be-resolved.md)
+- [Acceptance and Acceptilation_11_30_2023 2_08_57 AM](acceptance-and-acceptilation-11-30-2023-2-08-57-am.md)
+- [Accepted for value Definition (from winners circle)](accepted-for-value-definition-from-winners-circle-11-30-2023-3-54-46-am.md) — https://www.youtube.com/@222222e
+- [Affidavit](affidavit.md) — https://www.law.cornell.edu/wex/affidavit
+- [All are equal under the law](all-are-equal-under-the-law.md)
+- [An affadavit must be rebutted point by point](an-affadavit-must-be-rebutted-point-by-point.md)
+- [An unrebutted affadavit stands as the truth](an-unrebutted-affadavit-stands-as-the-truth.md)
+- [Claim_Black's Law 6th_11_30_2023 1_58_43 AM](claim-blacks-law-6th-11-30-2023-1-58-43-am.md)
+- [Claims made without accountability are void](claims-made-without-accountability-are-void.md)
+- [Common Law_ Wex _ US Law _ LII _ Legal Information Institute](common-law-wex-12-26-2023-12-23-07-pm.md) — https://www.law.cornell.edu/wex/common_law
+- [difference between legal and lawful - Google Search](difference-between-legal-and-lawful-google-search-12-6-2023-11-54-02-pm.md)
+- [ENS LEGIS Definition & Meaning - Black's Law Dictionary](ens-legis-definition-meaning-blacks-law-dictionary-11-28-2023-10-52-39-pm.md)
+- [Fiduciary blks law 4th def](fiduciary-blks-law-4th-def.md)
+- [Fiduciary def](fiduciary-def.md) — https://www.law.cornell.edu/wex/fiduciary
+- [Fraud vitiates the most solemn promise](fraud-vitiates-the-most-solemn-promise.md)
+- [Ignorance is no respecter, it affects all without regard to position or title.](ignorance-is-no-respecter-it-affects-all-without-regard-to-position-or-title.md)
+- [In America the government is the servant of the sovereign people](in-america-the-government-is-the-servant-of-the-sovereign-people.md)
+- [It is self evident that all men are endowed by their creator with equal unalienable rights](it-is-self-evident-that-all-men-are-endowed-by-their-creator-with-equal-unalienable-rights.md)
+- [Might does not make right](might-does-not-make-right.md)
+- [Money_Black's Law 4th](money-blacks-law-4th-11-30-2023-2-16-48-am.md)
+- [Notice to the agent is notice to the principal](notice-to-the-agent-is-notice-to-the-principal.md)
+- [Notice to the principal is notice to the agent](notice-to-the-principal-is-notice-to-the-agent.md)
+- [Payment_11_23_2023 2_39_33 AM](payment-11-23-2023-2-39-33-am.md)
+- [Payment 2_Black'sLaw4th.pdf —](payment-2-blackslaw4th.pdf-11-30-2023-1-09-07-am.md)
+- [Payment 3_Black'sLaw4th.pdf —_11_30_2023 1_09_17 AM](payment-3-blackslaw4th.pdf-11-30-2023-1-09-17-am.md)
+- [Payment Black'sLaw4th](payment-blackslaw4th-11-23-2023-2-39-20-am.md)
+- [Payment_Blacks Law 6th_11_30_2023 1_15_14 AM](payment-blacks-law-6th-11-30-2023-1-15-14-am.md)
+- [Recoupment and Recourse_Black's Law 6th_11_30_2023 1_43_48 AM](recoupment-and-recourse-blacks-law-6th-11-30-2023-1-43-48-am.md)
+- [Solvent Estate](solvent-estate.md)
+- [Tender Black'sLaw4th](tender-blackslaw4th-11-23-2023-2-38-19-am.md)
+- [The created can never be greater than the creator](the-created-can-never-be-greater-than-the-creator.md)
+- [The people are sovereign](the-people-are-sovereign.md)
+- [Thou shalt not bear false witness](thou-shalt-not-bear-false-witness.md)
+- [Thou shalt not steal](thou-shalt-not-steal.md)
+- [Truth affects but cannot be affected](truth-affects-but-cannot-be-affected.md)
+- [Truth is expressed in the form of an affadavit](truth-is-expressed-in-the-form-of-an-affadavit.md)
+- [Truth stands supreme](truth-stands-supreme.md)
+- [Truth will out](truth-will-out.md)
+- [We cannot give to anyone or anything any power or authority we do not have](we-cannot-give-to-anyone-or-anything-any-power-or-authority-we-do-not-have.md)
+- [While the battle continues, he who first leaves the field loses](while-the-battle-continues-he-who-first-leaves-the-field-loses.md)
+- [Without Recourse and Without Prejudice_Black's Law 6th_11_30_2023 1_54_03 AM](without-recourse-and-without-prejudice-blacks-law-6th-11-30-2023-1-54-03-am.md)

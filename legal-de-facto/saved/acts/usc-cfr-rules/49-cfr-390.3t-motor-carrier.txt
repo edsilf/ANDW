@@ -1,0 +1,23 @@
+49 C.F.R. 390.3T: General applicability (motor carrier definition excerpt)
+Citation: 49 C.F.R. 390.3T
+Source: https://www.law.cornell.edu/cfr/text/49/390.3T
+Note: Print of a U.S. government text (Cornell LII or agency page presentation; the law itself is a U.S. government work).
+Extraction: pdftotext from a saved print; check the source link for exact wording.
+Status: public domain / U.S. government work (or old statute), included in full.
+========================================================================
+
+Source
+
+              Motor carrier                                                                 49 CFR § 390.5T
+                                                                                            (/cfr/text/49/390.5T)
+              Motor carrier means a for-hire motor carrier or a
+              private motor carrier. The term includes a motor
+              carrier's agents, officers and representatives as                             Scoping language
+              well as employees responsible for hiring,                                     Unless specifically
+              supervising, training, assigning, or dispatching of                           defined elsewhere, in
+              drivers and employees concerned with the                                      this subchapter:
+              installation, inspection, and maintenance of motor
+              vehicle equipment and/or accessories. For
+              purposes of this subchapter, this definition
+              includes the terms employer, and exempt motor
+              carrier.

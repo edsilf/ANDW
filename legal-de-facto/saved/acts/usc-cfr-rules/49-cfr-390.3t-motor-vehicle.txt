@@ -1,0 +1,23 @@
+49 C.F.R. 390.3T: General applicability (motor vehicle definition excerpt)
+Citation: 49 C.F.R. 390.3T
+Source: https://www.law.cornell.edu/cfr/text/49/390.3T
+Note: Print of a U.S. government text (Cornell LII or agency page presentation; the law itself is a U.S. government work).
+Extraction: pdftotext from a saved print; check the source link for exact wording.
+Status: public domain / U.S. government work (or old statute), included in full.
+========================================================================
+
+Source
+
+              Motor vehicle                                                                49 CFR § 390.5T
+                                                                                           (/cfr/text/49/390.5T)
+              Motor vehicle means any vehicle, machine,
+              tractor, trailer, or semitrailer propelled or drawn
+              by mechanical power and used upon the highways                               Scoping language
+              in the transportation of passengers or property, or                          Unless specifically
+              any combination thereof determined by the                                    defined elsewhere, in
+              Federal Motor Carrier Safety Administration, but                             this subchapter:
+              does not include any vehicle, locomotive, or car
+              operated exclusively on a rail or rails, or a trolley
+              bus operated by electric power derived from a
+              fixed overhead wire, furnishing local passenger
+              transportation similar to street-railway service.

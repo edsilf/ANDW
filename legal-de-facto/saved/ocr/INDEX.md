@@ -1,0 +1,106 @@
+# Saved item pointers (Legal side)
+
+For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot.
+
+These are link stubs for screenshots of definitions, statutes, maxim cards and similar items. The screenshots and their text are not included in the public version. Each stub names the item and, where known, a public place to read it.
+
+- [12 USC 1337 (Jurisdiction) Commerce and antitrust regs](12-usc-1337-jurisdiction-commerce-and-antitrust-regs-1-24-2024-1-05-58-am.md)
+- [12 USC 221 (Definitions for Fed Res Act 16 1 and 2)](12-usc-221-definitions-for-fed-res-act-16-1-and-2-1-3-2024-9-36-48-pm.md) — https://www.law.cornell.edu/uscode/text/12/221
+- [12 USC 221a (Definitions for Fed Res Act 16 1 and 2 Continued)](12-usc-221a-definitions-for-fed-res-act-16-1-and-2-continued-1-3-2024-9-36-57-pm.md) — https://www.law.cornell.edu/uscode/text/12/221a
+- [12 USC 222 Fed Res Districts and Membership of national banks](12-usc-222-fed-res-districts-and-membership-of-national-banks-1-3-2024-9-37-04-pm.md) — https://www.law.cornell.edu/uscode/text/12/222
+- [12 USC 412 (Same thing as Fed Res Act 16 sec 2)](12-usc-412-same-thing-as-fed-res-act-16-sec-2-1-3-2024-9-26-38-pm.md) — https://www.law.cornell.edu/uscode/text/12/412
+- [12 USC 83 No bank can make loans based on its own stock](12-usc-83-no-bank-can-make-loans-based-on-its-own-stock-1-3-2024-9-17-10-pm.md) — https://www.law.cornell.edu/uscode/text/12/83
+- [15 USC 1662 (no advertisement can say 1 that a specific installment can be arranged, 2 that a down payment is required)](15-usc-1662-no-advertisement-can-say-1-that-a-specific-installment-can-be-arranged-2-that-a-down-payment-is-required.md) — https://www.law.cornell.edu/uscode/text/15/1662
+- [15 USC 1692 - Congressional findings and declaration of purpose](15-usc-1692-congressional-findings-and-declaration-of-purpose-12-15-2023-3-24-42-am.md) — https://www.law.cornell.edu/uscode/text/15/1692
+- [15 USC 26 (shows that you have the right to use the courts as long as you subject yourself to their jurisdicion)](15-usc-26-shows-that-you-have-the-right-to-use-the-courts-as-long-as-you-subject-yourself-to-their-jurisdicion.md) — https://www.law.cornell.edu/uscode/text/15/26
+- [18 USC 1545 Safe Conduct Violation](18-usc-1545-safe-conduct-violation.md) — https://www.law.cornell.edu/uscode/text/18/1545
+- [18 USC 1621 (use this to grab any cop, judge or any other public servant by the ball sack)](18-usc-1621-use-this-to-grab-any-cop-judge-or-any-other-public-servant-by-the-ball-sack.md) — https://www.law.cornell.edu/uscode/text/18/1621
+- [18 USC 241 Conspiracy against rights](18-usc-241-conspiracy-against-rights.md) — https://www.law.cornell.edu/uscode/text/18/241
+- [18 USC 242 Deprivation of rights under color of law](18-usc-242-deprivation-of-rights-under-color-of-law.md) — https://www.law.cornell.edu/uscode/text/18/242
+- [18 USC 31 (Definitions 6 is motor vehicle 10 is commercial)](18-usc-31-definitions-6-is-motor-vehicle-10-is-commercial.md) — https://www.law.cornell.edu/uscode/text/18/31
+- [18 USC 912 (crush corporations that pretend to be government. There are many out there)](18-usc-912-crush-corporations-that-pretend-to-be-government.-there-are-many-out-there.md) — https://www.law.cornell.edu/uscode/text/18/912
+- [26 CFR § 301.7701-11 - Social security number (what a Social Security number REALLY is)](26-cfr-301.7701-11-social-security-number-what-a-social-security-number-really-is.md) — https://www.law.cornell.edu/cfr/text/26/301.7701-11
+- [26 USC 7806 (construction of title)](26-usc-7806-construction-of-title.md) — https://www.law.cornell.edu/uscode/text/26/7806
+- [28 USC 1331 Jurisdiction, Federal question](28-usc-1331-jurisdiction-federal-question-1-21-2024-3-38-31-pm.md) — https://www.law.cornell.edu/uscode/text/28/1331
+- [28 USC 454 and 607 (judges and public officials cannot practice law)](28-usc-454-and-607-judges-and-public-officials-cannot-practice-law.md) — https://www.law.cornell.edu/uscode/text/28/454
+- [28 USC 5845 (Firearm and Arm different) (one public other private)](28-usc-5845-firearm-and-arm-different-one-public-other-private.md) — https://www.law.cornell.edu/uscode/text/26/5845
+- [31 CFR 328.4 Effect of restrictive endorsements](31-cfr-328.4-effect-of-restrictive-endorsements.md) — https://www.law.cornell.edu/cfr/text/31/328.4
+- [4 USC 101 (exact oath all State public servants have to give)](4-usc-101-exact-oath-all-state-public-servants-have-to-give.md) — https://www.law.cornell.edu/uscode/text/4/101
+- [4 USC 72 (every state, city or county are all physically legally located in the District of Columbia)](4-usc-72-every-state-city-or-county-are-all-physically-legally-located-in-the-district-of-columbia.md) — https://www.law.cornell.edu/uscode/text/4/72
+- [5 USC 3331 (exact oath all public servants have to give)](5-usc-3331-exact-oath-all-public-servants-have-to-give.md) — https://www.law.cornell.edu/uscode/text/5/3331
+- [50 USC 842 (communists dont have any rights)](50-usc-842-communists-dont-have-any-rights.md) — https://www.law.cornell.edu/uscode/text/50/842
+- [Abatement](abatement-12-13-2023-3-50-05-am.md) — https://www.law.cornell.edu/wex/abatement
+- [Abatement Wex](abatement-wex-12-13-2023-3-50-39-am.md) — https://www.law.cornell.edu/wex/abatement
+- [Acceptance and Acceptilation_11_30_2023 2_08_57 AM](acceptance-and-acceptilation-11-30-2023-2-08-57-am.md)
+- [Accepted for value Definition (from winners circle)](accepted-for-value-definition-from-winners-circle-11-30-2023-3-54-46-am.md) — https://www.youtube.com/@222222e
+- [Allonge (attachment that has an endorsement)](allonge-attachment-that-has-an-endorsement-11-23-2023-1-35-00-am.md)
+- [Borrower 1](borrower-1-12-16-2023-6-50-22-am.md)
+- [Borrower 2](borrower-2-12-16-2023-6-50-11-am.md)
+- [Borrower 3](borrower-3-12-16-2023-6-50-00-am.md)
+- [Borrower, The Bank, And Where The Power](borrower-the-bank-and-where-the-power.md)
+- [Claim_Black's Law 6th_11_30_2023 1_58_43 AM](claim-blacks-law-6th-11-30-2023-1-58-43-am.md)
+- [Compensation_Black's Law 6th_11_30_2023 2_04_33 AM](compensation-blacks-law-6th-11-30-2023-2-04-33-am.md)
+- [constructive fraud _ Wex _ US Law _ LII _ Legal Information Institute](constructive-fraud-wex-3-21-2024-4-22-35-pm.md) — https://www.law.cornell.edu/wex/constructive_fraud
+- [Consumer Credit Transaction](consumer-credit-transaction-11-30-2023-2-29-59-pm.md)
+- [Counter Claim_Black's Law 6th_11_30_2023 1_57_07 AM](counter-claim-blacks-law-6th-11-30-2023-1-57-07-am.md)
+- [Creditor (along with down payment)_Wex_12_8_2023 10_46_58 PM](creditor-along-with-down-payment-wex-12-8-2023-10-46-58-pm.md) — https://www.law.cornell.edu/wex/creditor
+- [Default and Default Judgement_Black's Law 6th_11_30_2023 1_25_11 AM](default-and-default-judgement-blacks-law-6th-11-30-2023-1-25-11-am.md)
+- [Default Judgement Wex 1](default-judgement-wex-1-12-13-2023-2-52-06-am.md) — https://www.law.cornell.edu/wex/default_judgment
+- [Default Judgement Wex 2](default-judgement-wex-2-12-13-2023-2-52-13-am.md) — https://www.law.cornell.edu/wex/default_judgment
+- [demurrer definition 1](demurrer-definition-1-12-13-2023-2-21-59-am.md) — https://www.law.cornell.edu/wex/demurrer
+- [demurrer definition 2](demurrer-definition-2-12-13-2023-2-22-12-am.md) — https://www.law.cornell.edu/wex/demurrer
+- [difference between legal and lawful - Google Search](difference-between-legal-and-lawful-google-search-12-6-2023-11-54-02-pm.md)
+- [Embezzlement](embezzlement-12-16-2023-6-47-36-am.md) — https://www.law.cornell.edu/wex/embezzlement
+- [endorse _ Wex _ US Law _ LII _ Legal Information Institute](endorse-wex-11-22-2023-11-31-29-pm.md) — https://www.law.cornell.edu/wex/endorse
+- [ENS LEGIS Definition & Meaning - Black's Law Dictionary](ens-legis-definition-meaning-blacks-law-dictionary-11-28-2023-10-52-39-pm.md)
+- [Fiduciary blks law 4th def](fiduciary-blks-law-4th-def.md)
+- [Fiduciary def](fiduciary-def.md) — https://www.law.cornell.edu/wex/fiduciary
+- [Fraudulent Conversion](fraudulent-conversion-12-16-2023-6-47-05-am.md)
+- [FTC Statement on Holders Rule, Attorney Fees](ftc-statement-on-holders-rule-attorney-fees.md)
+- [Idemnification and Idemnity_11_30_2023 2_06_25 AM](idemnification-and-idemnity-11-30-2023-2-06-25-am.md) — https://www.law.cornell.edu/wex/indemnity
+- [Indorsement (pg 914) Black'sLaw4th —](indorsement-pg-914-blackslaw4th-11-23-2023-1-30-13-am.md)
+- [Indorsement 2 (plus inducement) Black'sLaw4th](indorsement-2-plus-inducement-blackslaw4th-11-23-2023-1-30-43-am.md)
+- [indorsement _ Wex _ US Law _ LII _ Legal Information Institute](indorsement-wex-11-22-2023-11-31-40-pm.md) — https://www.law.cornell.edu/wex/indorsement
+- [installment contract 2 _ Wex _ US Law _ LII _ Legal Information Institute](installment-contract-2-wex-11-30-2023-2-27-27-pm.md) — https://www.law.cornell.edu/wex/installment_contract
+- [installment contract _ Wex _ US Law _ LII _ Legal Information Institute](installment-contract-wex-11-30-2023-2-27-19-pm.md) — https://www.law.cornell.edu/wex/installment_contract
+- [instrument _ Wex _ US Law _ LII _ Legal Information Institute](instrument-wex-11-22-2023-11-31-48-pm.md) — https://www.law.cornell.edu/wex/instrument
+- [interest _ Wex _ US Law _ LII _ Legal Information Institute](interest-wex-11-22-2023-11-31-55-pm.md) — https://www.law.cornell.edu/wex/interest
+- [Jurisdiction Definition](jurisdiction-definition.md) — https://www.law.cornell.edu/wex/jurisdiction
+- [Litigation](litigation.md) — https://www.law.cornell.edu/wex/litigation
+- [Money_Black's Law 4th](money-blacks-law-4th-11-30-2023-2-16-48-am.md)
+- [Novation_Black's Law 6th_11_30_2023 2_25_01 AM](novation-blacks-law-6th-11-30-2023-2-25-01-am.md)
+- [Novation_Blacks Law 4th_11_30_2023 2_23_07 AM](novation-blacks-law-4th-11-30-2023-2-23-07-am.md)
+- [Offset_Black's Law 6th_11_30_2023 1_46_29 AM](offset-blacks-law-6th-11-30-2023-1-46-29-am.md)
+- [Payment_11_23_2023 2_39_33 AM](payment-11-23-2023-2-39-33-am.md)
+- [Payment 2_Black'sLaw4th.pdf —](payment-2-blackslaw4th.pdf-11-30-2023-1-09-07-am.md)
+- [Payment 3_Black'sLaw4th.pdf —_11_30_2023 1_09_17 AM](payment-3-blackslaw4th.pdf-11-30-2023-1-09-17-am.md)
+- [Payment Black'sLaw4th](payment-blackslaw4th-11-23-2023-2-39-20-am.md)
+- [Payment_Blacks Law 6th_11_30_2023 1_15_14 AM](payment-blacks-law-6th-11-30-2023-1-15-14-am.md)
+- [Performance_Black's Law 6th_11_30_2023 1_17_46 AM](performance-blacks-law-6th-11-30-2023-1-17-46-am.md)
+- [Personal Jurisdiction Definition](personal-jurisdiction-definition.md) — https://www.law.cornell.edu/wex/personal_jurisdiction
+- [private right of action](private-right-of-action-12-26-2023-5-55-38-pm.md)
+- [Recoupment and Recourse_Black's Law 6th_11_30_2023 1_43_48 AM](recoupment-and-recourse-blacks-law-6th-11-30-2023-1-43-48-am.md)
+- [Retail Installment Contract_11_30_2023 2_27_59 PM](retail-installment-contract-11-30-2023-2-27-59-pm.md)
+- [Set-Off_Black's Law 6th_11_30_2023 1_34_44 AM](set-off-blacks-law-6th-11-30-2023-1-34-44-am.md)
+- [Solvent Estate](solvent-estate.md)
+- [Subject Matter Jurisdiction Definition](subject-matter-jurisdiction-definition.md) — https://www.law.cornell.edu/wex/subject_matter_jurisdiction
+- [Subrogation](subrogation-12-13-2023-3-49-13-am.md) — https://www.law.cornell.edu/wex/subrogation
+- [Subrogation notice](subrogation-notice-12-13-2023-3-49-21-am.md) — https://www.law.cornell.edu/wex/subrogation
+- [Summary Judgement_Black's Law 6th_11_30_2023 1_29_38 AM](summary-judgement-blacks-law-6th-11-30-2023-1-29-38-am.md)
+- [Tender Black'sLaw4th](tender-blackslaw4th-11-23-2023-2-38-19-am.md)
+- [UCC 1 Form (Commercial Lien)](ucc-1-form-commercial-lien.md) — https://www.law.cornell.edu/ucc/9
+- [UCC 2-206 Offer and acceptance in formation of contract](ucc-2-206-offer-and-acceptance-in-formation-of-contract.md) — https://www.law.cornell.edu/ucc/2/2-206
+- [UCC 2-207 additional terms in acceptance or confirmation](ucc-2-207-additional-terms-in-acceptance-or-confirmation.md) — https://www.law.cornell.edu/ucc/2/2-207
+- [UCC 2-612 (installment Contract, Breach)](ucc-2-612-installment-contract-breach.md) — https://www.law.cornell.edu/ucc/2/2-612
+- [UCC 3-102 Subject matter (regarding instruments)](ucc-3-102-subject-matter-regarding-instruments.md) — https://www.law.cornell.edu/ucc/3/3-102
+- [UCC 3-104 Negotiable instrument](ucc-3-104-negotiable-instrument.md) — https://www.law.cornell.edu/ucc/3/3-104
+- [UCC 3-105 Issue of instrument](ucc-3-105-issue-of-instrument.md) — https://www.law.cornell.edu/ucc/3/3-105
+- [UCC 3-109 Payable to Bearer or to order](ucc-3-109-payable-to-bearer-or-to-order-1-3-2024-9-49-22-pm.md) — https://www.law.cornell.edu/ucc/3/3-109
+- [UCC 3-114 CONTRADICTORY TERMS OF INSTRUMENT (writing prevails over print)](ucc-3-114-contradictory-terms-of-instrument-writing-prevails-over-print-1-8-2024-6-47-59-pm.md) — https://www.law.cornell.edu/ucc/3/3-114
+- [UCC 3-202 RECISSION (not holder in due course if alteration ie bank putting wo recourse on note and don't need to pay if alteration per ucc3501](ucc-3-202-recission-not-holder-in-due-course-if-alteration-ie-bank-putting-wo-recourse-on-note-and-dont-need-to-pay-if.md) — https://www.law.cornell.edu/ucc/3/3-202
+- [UCC 3-302 Holder in due course-1](ucc-3-302-holder-in-due-course-1.md) — https://www.law.cornell.edu/ucc/3/3-302
+- [UCC 3-409 Acceptance of draft certified check](ucc-3-409-acceptance-of-draft-certified-check.md) — https://www.law.cornell.edu/ucc/3/3-409
+- [UCC 3-501 Presentment (You can orally present an instrument)](ucc-3-501-presentment-you-can-orally-present-an-instrument.md) — https://www.law.cornell.edu/ucc/3/3-501
+- [UCC 3-503 Notice of Dishonor (You issue this if bank rejects your instrument)](ucc-3-503-notice-of-dishonor-you-issue-this-if-bank-rejects-your-instrument.md) — https://www.law.cornell.edu/ucc/3/3-503
+- [UCC 3-505 Evidence of Dishonor (letters of non acceptance of instruments are dishonor evidence)](ucc-3-505-evidence-of-dishonor-letters-of-non-acceptance-of-instruments-are-dishonor-evidence.md) — https://www.law.cornell.edu/ucc/3/3-505
+- [Without Recourse and Without Prejudice_Black's Law 6th_11_30_2023 1_54_03 AM](without-recourse-and-without-prejudice-blacks-law-6th-11-30-2023-1-54-03-am.md)

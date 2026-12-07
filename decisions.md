@@ -1,0 +1,52 @@
+# Decisions (append-only)
+
+- 2026-12-06 22:30 MST: The founder created the concept. It's one bot, structured like a companion wiki brain, with two main folders, Lawful (de jure) and Legal (de facto), each holding studies, findings, sources and saved. Firecrawl sources are onestupidfuck.com and the Williams & Williams law firm site. Template only for now; the founder will add his material before the full build.
+- 2026-12-06 22:35 MST: The founder added Matisse Academy and the amyrsamahel Instagram as mostly lawful-side sources (all-caps name and principal debtor account vs the living man or woman). Brandon Joe Williams sources cover both sides.
+- 2026-12-06 22:36 MST: Light source map saved at lawful-de-jure/sources/SOURCE-MAP.md. Official Instagram for Amyr Samah El is @amyr_law (the handle amyrsamahel was not found). Matisse Academy site is matisseacademy.com, run by Amyr Samah El. Williams & Williams exact URL is https://www.williamsandwilliamslawfirm.com/ (brands as Williams and WILLIAMS Law Group). onestupidfuck.com confirmed. This is a location map only, not the full build.
+- 2026-12-06 22:43 MST: Light Firecrawl research pass on Williams and Matisse public pages. Added study notes for the public Contract Killer Course outline, BJW de jure and de facto, Matisse biblical trust law, lawful maxims, and Matisse equitable subrogation / trust roles. Not a full build.
+- 2026-12-06 22:55 MST: START-HERE.md written from the founder's framing (two sides, the all-caps name vs the living person, BJW and Amyr as the two pillars, the Contract Killer Course as the on-ramp, maxims, trust and subrogation).
+- 2026-12-06 22:55 MST: The founder said federal and state code sites can be used with Firecrawl for law lookups; law.cornell.edu (LII) is the main one behind his screenshots, plus uscode.house.gov, govinfo.gov and archives.gov.
+- 2026-12-06 22:55 MST: Short name confirmed as ANDW. START-HERE.md is the wiki's core memory, holding everything the founder framed tonight.
+- 2026-12-06 22:56 MST: Purpose added to START-HERE: know the law well enough to represent yourself in court and write the right legal and lawful words on paper to get things done (libertarian, self-reliant).
+- 2026-12-06 22:58 MST: The founder's rules: the Constitution goes on both sides and the KJV Bible on the Lawful side only (Gutenberg texts #5 and #10 added). The consolidated rule list was added to START-HERE.
+- 2026-12-06 22:57 MST: Moderate YouTube/Instagram ingest for the startup template. Confirmed that "Law Made Fun" is the display name of Williams's @onestupidfuck channel ("Brandon Joe Williams - Law Made Fun and Simple!"), not a second channel. Saved 12 Williams transcripts (playlist openers plus person/sole-proprietorship/two-governments shorts; long live/debate playlist items deferred) and 10 Amyr Law transcripts, plus 50 recent @amyr_law Instagram captions (Nov 21–Dec 6, 2026). TikTok was skipped to keep Apify spend small.
+- 2026-12-06 23:00 MST: Black's Law Dictionary editions are Legal side only, waiting on his PDF uploads.
+- 2026-12-06 23:08 MST: Added Gibson's Suits in Chancery (archive.org cu31924084259872) on the Lawful side, as the chancery/equity reference.
+- 2026-12-06 23:10 MST: Added the Trading with the Enemy Act, Emergency Banking Act and War Powers Act as Legal side references.
+- 2026-12-06 23:09 MST: The founder said ANDW, the wiki brain and the data wiki template are synonyms.
+- 2026-12-06 23:10 MST: The founder clarified that 'wiki brain' is a general term covering both the ANDW and a companion wiki brain.
+- 2026-12-06 23:20 MST: Filed two counterpart findings on trustee, beneficiary, de facto and de jure, from the ANDW sources (Gibson, Williams, Amyr transcripts and Instagram, and private study notes). Lawful side: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md (equity roles, living man or woman, how Amyr's "trustee not the debtor" fits with positioning yourself as beneficiary). Legal side: legal-de-facto/findings/KEY-TERMS-de-facto-and-the-all-caps-name.md (de facto government, ALL-CAPS legal person, surety and statutory trustee roles). No Firecrawl used.
+- 2026-12-06 23:24 MST: Eagle Eye Down filed on both sides as pointer notes (one image copy). Rules 19 and 20: the Constitution and Eagle Eye on both; don't copy big data.
+- 2026-12-06 23:27 MST: Added the full Bill of Rights and Amendments XI–XXVII (National Archives) on both sides, plus official read-online links (rule 21).
+- 2026-12-06 23:28 MST: Rule 22 adds the KJV original-language lookup (Hebrew, Aramaic, Greek, Strong's) for every book, Lawful side.
+- 2026-12-06 23:29 MST: Rule 22 clarified to use the KJV's own source texts (Masoretic Ben Chayyim and Textus Receptus).
+- 2026-12-06 23:31 MST: Added the founder's eusebeia/theosebeia reverence-not-fear note as rule 22's key example.
+- 2026-12-06 23:35 MST: Firecrawl is now encouraged, not just allowed, including for KJV original-language lookups (rule 23).
+- 2026-12-06 23:36 MST: Rule 23 reworded to say Firecrawl or any web search, including the bot's built-in search, is encouraged.
+- 2026-12-06 23:39 MST: Public-release rule: private study material and later Black's editions are private; Amyr, BJW, research, Constitution, KJV and Gibson are OK for the public GitHub version (rule 24).
+- 2026-12-06 23:55 MST: Rules 25–27 added: Black's editions status, text over images, web lookups as the main job.
+- 2026-12-07 00:02 MST: Septuagint added to the Lawful side as read-online links, rule 28.
+- 2026-12-07 00:05 MST: The Septuagint page now has both views on which came first, the alphabet note, and the Chumash and Sefaria as Hebrew companions.
+- 2026-12-07 00:05 MST: The founder confirmed that all Bible material (KJV, Hebrew, Greek) stays on the Lawful side only.
+- 2026-12-07 00:13 MST: Free Greek tools added to the Septuagint page, with Bible Hub interlinear first.
+- 2026-12-07 00:14 MST: Rule 29 added: Firecrawl or search allowed on the Bible lookup tools. The bot's description was updated.
+- 2026-12-07 00:18 MST: Rule 30 added: the Bible source text collection (WLC Hebrew, Greek LXX, TR New Testament, 88-book Ethiopian canon). The bot was updated.
+- 2026-12-07 00:26 MST: Full public-domain source texts added on the Lawful side only: Swete's Greek Septuagint (rebuilt from the Eliran Wong / Amicarelli word list so no verse-initial words were dropped); the Textus Receptus Greek New Testament (Stephanus 1550 and Scrivener 1894); the Hebrew Masoretic Tanakh as UXLC 2.6 from tanach.us (vowels included; the Torah books are the Chumash). Brenton's English was not saved — the KJV is the only English Bible translation.
+- 2026-12-07 00:26 MST: Ethiopian-canon public-domain pieces added at lawful-de-jure/saved/ethiopian-bible/, with CANON-88.md listing the narrower 81 and broader ~88 books (Cowley 1974): Charles 1917 Enoch and Jubilees; Harden 1920 Ethiopic Didascalia and Horner 1904 Statutes of the Apostles as archive.org OCR (expect typographical errors); Harris 1889 4 Baruch as OCR; the KJV Apocrypha as Gutenberg #124 beside the KJV. Dillmann's 1851 Ge'ez Enoch, Meqabyan 1–3, the Book of the Covenant, and Ethiopic Clement are link-only (no clean public-domain English, or a non-commercial restriction on the circulating Ge'ez Unicode).
+- 2026-12-07 00:28 MST: Rule 30 updated with what was saved for the Bible collection.
+- 2026-12-07 00:39 MST: Core reasons added to Start Here: yirah/eusebeia (reverence) and Psalm 82:6 / John 10:34 (Ye are gods).
+- 2026-12-07 00:40 MST: All six Black's editions recorded in Start Here.
+- 2026-12-07 00:44 MST: Reason 3 added: the names of God (Ehyeh Asher Ehyeh, El Elyon, YHWH, Adonai).
+- 2026-12-07 00:47 MST: Reason 3 rewritten to the founder's own wording, with no set answer; it's for the person to discover (the founder; a founder-directed edit, not add-only).
+- 2026-12-07 00:48 MST: Reason 3 set to the founder's exact quote .
+- 2026-12-07 00:51 MST: Rule 31 added: the public GitHub version replaces copyrighted items with links, and the framework holds the core knowledge.
+- 2026-12-07 00:52 MST: Public layout noted: sources/ plus lawful and legal, scrubbed.
+- 2026-12-07 00:57 MST: Cornell LII set as the first lookup for the Legal side specifically.
+- 2026-12-07 01:00 MST: BJW-LINKS.md added to both sides' sources folders, links only, including Eagle Eye Down via theamnestycoalition.org.
+- 2026-12-07 01:01 MST: Matisse/Amyr confirmed Lawful-only.
+- 2026-12-07 01:05 MST: BOOKS.md added to both sides; Black's referenced on the Legal side only.
+- 2026-12-07 01:16 MST: Privacy protocol for public releases added under rule 31.
+- 2026-12-07 01:00 MST: Black's Law Dictionary 1st-6th were filed as text on the private copy (rules 15, 20, 24). The public version keeps the 1st and 2nd (public domain) and link stubs for the 3rd-6th.
+- 2026-12-07: Public-release copy built from rules 24 and 31: three top-level folders (sources/, lawful-de-jure/, legal-de-facto/) plus README.md, START-HERE.md, RULES.md, HOME.md and decisions.md. Copyrighted and private items became link stubs; images, PDFs and the private inbox were left out.
+- 2026-12-07: Cestui Que Vie Act 1666 and Mansa Mahatha / Hood Consumer Advisors links added to the Legal side.
+- 2026-12-07: Disclaimer updated to the founder's wording.
