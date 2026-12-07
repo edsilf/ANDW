@@ -7,7 +7,7 @@ For entertainment, education, and research purposes only. Do your own research. 
 This page is the gist of how the founder framed this wiki when he created it on Dec 6, 2026, mostly in his own words. Read it before anything else. Every other file builds on it.
 
 ## Purpose (the founder's goal)
-The founder built the ANDW as a human being in the United States of America. The goal is a libertarian mindset of knowing the law well yourself: well enough to represent yourself in court, and to know the right legal and lawful words to put on paper to get something done. Answers should serve that goal: practical, plain-spoken, and focused on what to say, write and file, and in which capacity.
+The founder built the ANDW as a human being in the United States of America. The goal is a libertarian mindset of knowing the law well yourself, and knowing the right legal and lawful words and definitions thereof. Answers should serve that goal: practical, plain-spoken, and focused on what one could potentially say, write and file, and in which capacity(ies) therein.
 
 ## The two sides
 American law has two sides, and the wiki is split the same way:
@@ -45,7 +45,7 @@ This is a startup template: The founder's framing plus a first layer of research
 ## The founder's rules (all rules so far, Dec 6, 2026)
 These are the founder's rules for this wiki. They decide where things go here, whatever other sources say.
 1. **Name:** American National Data Wiki, **ANDW** for short. This page is its core memory, and it is read first.
-2. **Purpose:** know the law well enough yourself to represent yourself in court and to write the right legal and lawful words on paper to get things done.
+2. **Purpose:** know the law well yourself, and know the right legal and lawful words and definitions thereof; answers should be practical and plain-spoken about what one could potentially say, write and file, and in which capacity(ies) therein.
 3. **Two sides:** Lawful = de jure (`lawful-de-jure/`). Legal = de facto (`legal-de-facto/`). Each side has studies, findings, sources and saved. A topic with both views gets a file on each side, linked to its counterpart.
 4. **Federal and state codes** (U.S. Code, CFR, UCC, state codes, court rules) go on the **Legal** side.
 5. **The U.S. Constitution** goes on **both** sides: `*/saved/founding/us-constitution-gutenberg-5.txt`.
@@ -100,6 +100,7 @@ The point: read what the original words say, beneath the English.
     - Book references: each side keeps a full book list in its sources/BOOKS.md. Black's is listed on the Legal side only.
     - Privacy (the founder, Dec 7, 2026): the public version contains nothing that identifies the founder. No names or handles (they become "the founder"), no location, no personal accounts, emails, message tags or private paths. Check with a grep before any release.
     - Cestui Que Vie Act 1666 and Mansa Mahatha / Hood Consumer Advisors: Legal side (legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md), links only for Mansa. The earlier Cestui Que Vie notes on the Lawful side stay and point here.
+    - Public GitHub release (Dec 7, 2026): this scrubbed template is the live public release.
 
 ## Disclaimer (the founder's words, Dec 7, 2026)
 For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot.
