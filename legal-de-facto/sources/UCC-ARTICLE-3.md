@@ -15,4 +15,4 @@ Cross-links:
 - [[legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-CANADA]] — Canada's Bills of Exchange Act, R.S.C. 1985, c. B-4 (full text)
 - [[legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-1882-UK]] — UK Bills of Exchange Act 1882 (full text)
 - [[legal-de-facto/studies/2026-12-06-negotiable-instruments-and-ucc]]
-- Saved UCC prints from the private study collection: [[legal-de-facto/saved/2026-12-06-a private collection-usc-ucc-cfr]]
+- Saved UCC prints from the private study collection: [[legal-de-facto/saved/2026-12-06-private-usc-ucc-cfr]]

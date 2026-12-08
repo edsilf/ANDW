@@ -41,3 +41,12 @@ Much of the understanding comes from seeing the difference between legal and law
 - **Our own notes, findings and framework files**: shared as information references.
 
 Everything linked rather than copied belongs to its creators. Please respect their copyrights.
+
+## What's new in 1.1
+- The founder talked with the wiki about topics of his choosing to set up a framework for its future note-taking; 1.1 archives those results so you can load the template into your own bot and continue from here.
+- New studies: the eusebeia / theosebeia concordance (Septuagint and Greek New Testament) and its Ethiopian-canon equivalents.
+- New: Amyr Samah El on being the beneficiary, not the trustee (with an Instagram links page), and a note on the "five foundational documents."
+- Fixed: the Cestui Que Vie Act 1666 wording now says "lessors and reversioners."
+- Indexes, rules and the decisions log updated to match.
+
+Full notes: [CHANGELOG.md](CHANGELOG.md)

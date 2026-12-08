@@ -60,7 +60,7 @@ Brandon's material covers both the Lawful (de jure) and Legal (de facto) sides, 
 - https://onestupidfuck.com/state-citizen-resources  
   <sub>from: lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md, lawful-de-jure/studies/bjw-de-jure.md, legal-de-facto/findings/KEY-TERMS-de-facto-and-the-all-caps-name.md +1 more</sub>
 - https://onestupidfuck.com/step-by-step-guide-start-here  
-  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md +2 more</sub>
+  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md +3 more</sub>
 - https://rumble.com/user/onestupidfuck  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://www.skool.com/the-pickletarian-war-room  
@@ -126,7 +126,7 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://www.facebook.com/nba.watts  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://www.instagram.com/amyr_law/  
-  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/2026-12_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/INDEX.md +1 more</sub>
+  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/2026-12-07_reel-transcripts-beneficiary-trustee.md, lawful-de-jure/saved/amyr-instagram/2026-12_amyr_law_captions.md +3 more</sub>
 - https://www.instagram.com/p/Df-n6L6Blbs/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgA59Wshsch/  
@@ -150,7 +150,7 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://www.instagram.com/p/Dgfj4dLR-6G/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-12_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgFomwDBngj/  
-  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/2026-12-07_reel-transcripts-beneficiary-trustee.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md +1 more</sub>
 - https://www.instagram.com/p/DgFSQ4BgYWZ/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DggErHsBgps/  
@@ -166,7 +166,7 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://www.instagram.com/p/DgikQbYzyfQ/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-12_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgImAaYgRRF/  
-  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/studies/five-foundational-documents.md</sub>
 - https://www.instagram.com/p/DgIOMu6B7ug/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgiTqsCxOZo/  
@@ -186,7 +186,7 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://www.instagram.com/p/DgNiXNBBs1m/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgOBYu2Jh_G/  
-  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/2026-12-07_reel-transcripts-beneficiary-trustee.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md</sub>
 - https://www.instagram.com/p/DgoEfL2yyXc/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-12_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgOPB6HkWhV/  
@@ -206,19 +206,19 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://www.instagram.com/p/DgVWiyRgaGu/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgWESZEBL6N/  
-  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/2026-12-07_reel-transcripts-beneficiary-trustee.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md</sub>
 - https://www.instagram.com/p/DgWSrSqBwE3/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgWUbwhkdT8/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgX60-AxfPc/  
-  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md +1 more</sub>
 - https://www.instagram.com/p/DgX9B9dAdph/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgXuvYMBuLl/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgYbbf7lj5G/  
-  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md</sub>
 - https://www.instagram.com/p/DgYi030Bj9A/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgYId0ZhTZp/  
@@ -226,17 +226,23 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://www.instagram.com/p/DgYlO0CxxFr/  
   <sub>from: lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
 - https://www.instagram.com/p/DgYXHkbSKTj/  
-  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md</sub>
+  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/amyr-instagram/2026-11_amyr_law_captions.md, lawful-de-jure/saved/amyr-instagram/2026-12-07_reel-transcripts-beneficiary-trustee.md +2 more</sub>
+- https://www.instagram.com/reel/DCuWlsZs1Jl/  
+  <sub>from: lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/studies/amyr-beneficiary-not-trustee.md</sub>
 - https://www.instagram.com/reel/DeU6QIYhMcc/  
   <sub>from: lawful-de-jure/studies/matisse-equitable-subrogation.md</sub>
+- https://www.instagram.com/reel/DgiTqsCxOZo/  
+  <sub>from: lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/studies/amyr-beneficiary-not-trustee.md, lawful-de-jure/studies/five-foundational-documents.md</sub>
+- https://www.instagram.com/reel/DSvuhybgSC3/  
+  <sub>from: lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/studies/amyr-beneficiary-not-trustee.md</sub>
 - http://matisseacademy.com  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/  
-  <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
+  <sub>from: lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/3day  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/3day-challenge-oct2026  
-  <sub>from: lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md, lawful-de-jure/studies/lawful-maxims.md +2 more</sub>
+  <sub>from: lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md, lawful-de-jure/studies/five-foundational-documents.md +3 more</sub>
 - https://matisseacademy.com/5day  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/academy-events-3279  
@@ -262,7 +268,7 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://matisseacademy.com/matisse-academy-online-shop  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/namecorrectionworkshop  
-  <sub>from: lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md, lawful-de-jure/studies/lawful-maxims.md +1 more</sub>
+  <sub>from: lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md, lawful-de-jure/studies/five-foundational-documents.md +2 more</sub>
 - https://matisseacademy.com/newsletter  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/our-services  
@@ -270,7 +276,7 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
 - https://matisseacademy.com/secure-the-car  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/strategycall  
-  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/sources/SOURCE-MAP.md, lawful-de-jure/studies/CORE-legal-vs-lawful-and-the-name.md +4 more</sub>
+  <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/sources/SOURCE-MAP.md +5 more</sub>
 - https://matisseacademy.com/tax-free  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://matisseacademy.com/the-blacksheep-community  
@@ -289,14 +295,14 @@ Matisse Academy / Amyr Samah El, Gibson, and other lawful-side links.
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://suretyshipmasterclass.com/agreement-7866-2033  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
-- http://tiktok.com/@amyr_law  
-  <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://www.tiktok.com/@amyr_law  
+  <sub>from: lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/sources/SOURCE-MAP.md</sub>
+- http://tiktok.com/@amyr_law  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://www.tiktok.com/@amyr_law/video/7185249940120276270  
   <sub>from: lawful-de-jure/studies/matisse-equitable-subrogation.md</sub>
 - https://www.youtube.com/@amyrlaw  
-  <sub>from: lawful-de-jure/saved/amyr-youtube/INDEX.md, lawful-de-jure/sources/SOURCE-MAP.md</sub>
+  <sub>from: lawful-de-jure/saved/amyr-youtube/INDEX.md, lawful-de-jure/sources/AMYR-INSTAGRAM-LINKS.md, lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://www.youtube.com/channel/UCB1Ys7q93TO3VqpSrSOXEBg  
   <sub>from: lawful-de-jure/sources/SOURCE-MAP.md</sub>
 - https://www.youtube.com/playlist?list=PLTdVNlow6t6UNikiFShHp7dG-cITTx_FD  
@@ -355,10 +361,28 @@ Codes, courts, Black's Law Dictionary and legal-side links.
   <sub>from: legal-de-facto/saved/acts/federal-reserve-act-section-16.txt</sub>
 - https://www.federalreserve.gov/aboutthefed/section29.htm  
   <sub>from: legal-de-facto/saved/acts/federal-reserve-act-section-29.txt</sub>
+- https://www.hoodconsumeradvisors.com/about  
+  <sub>from: legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md</sub>
+- https://www.hoodconsumeradvisors.com/beginner-course  
+  <sub>from: legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md</sub>
+- https://www.hoodconsumeradvisors.com/courses  
+  <sub>from: legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md</sub>
 - https://www.law.cornell.edu  
   <sub>from: legal-de-facto/studies/bjw-de-facto.md</sub>
-- https://laws-lois.justice.gc.ca/eng/acts/b-4/  
-  <sub>from: legal-de-facto/saved/acts/link-only/bills-of-exchange-act-r-s-c-1985-c-b-4-canada.md</sub>
+- https://laws-lois.justice.gc.ca/eng/acts/B-4/  
+  <sub>from: legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-CANADA.md</sub>
+- https://laws-lois.justice.gc.ca/eng/XML/B-4.xml  
+  <sub>from: legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-CANADA.md</sub>
+- https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/  
+  <sub>from: legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-1882-UK.md</sub>
+- https://www.uniformlaws.org/acts/ucc  
+  <sub>from: legal-de-facto/sources/UCC-ARTICLE-3.md</sub>
+- https://www.uscourts.gov/rules-policies/current-rules-practice-procedure/federal-rules-civil-procedure  
+  <sub>from: legal-de-facto/sources/FEDERAL-RULES-OF-CIVIL-PROCEDURE.md</sub>
+- https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf  
+  <sub>from: legal-de-facto/sources/FEDERAL-RULES-OF-CIVIL-PROCEDURE.md</sub>
+- https://www.youtube.com/@Hoodconsumeradvisors  
+  <sub>from: legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md</sub>
 - https://www.youtube.com/watch?v=Qri0FHLO3ms  
   <sub>from: legal-de-facto/saved/bjw-youtube/2024-01-04_Qri0FHLO3ms_how-to-have-infinite-money-in-less-than-10-minutes.md</sub>
 - https://www.youtube.com/watch?v=SFCp6IUmdEI  
@@ -447,6 +471,8 @@ Law lookups (Cornell LII first for the Legal side, uscode.house.gov, govinfo.gov
   <sub>from: legal-de-facto/saved/acts/usc-cfr-rules/49-cfr-390.3t-driver.txt, legal-de-facto/saved/acts/usc-cfr-rules/49-cfr-390.3t-motor-carrier.txt, legal-de-facto/saved/acts/usc-cfr-rules/49-cfr-390.3t-motor-vehicle-f3.txt +1 more</sub>
 - https://www.law.cornell.edu/cfr/text/49/390.5T  
   <sub>from: legal-de-facto/saved/acts/usc-cfr-rules/49-cfr-390.5t.txt</sub>
+- https://www.law.cornell.edu/rules/frcp  
+  <sub>from: legal-de-facto/sources/FEDERAL-RULES-OF-CIVIL-PROCEDURE.md</sub>
 - https://www.law.cornell.edu/rules/frcp/rule_37  
   <sub>from: legal-de-facto/saved/acts/usc-cfr-rules/frcp-rule-37.txt</sub>
 - https://www.law.cornell.edu/rules/frcp/rule_55  
@@ -473,6 +499,8 @@ Law lookups (Cornell LII first for the Legal side, uscode.house.gov, govinfo.gov
   <sub>from: legal-de-facto/saved/ocr/INDEX.md, legal-de-facto/saved/ocr/ucc-2-207-additional-terms-in-acceptance-or-confirmation.md</sub>
 - https://www.law.cornell.edu/ucc/2/2-612  
   <sub>from: legal-de-facto/saved/ocr/INDEX.md, legal-de-facto/saved/ocr/ucc-2-612-installment-contract-breach.md</sub>
+- https://www.law.cornell.edu/ucc/3  
+  <sub>from: legal-de-facto/sources/UCC-ARTICLE-3.md</sub>
 - https://www.law.cornell.edu/ucc/3/3-102  
   <sub>from: legal-de-facto/saved/ocr/INDEX.md, legal-de-facto/saved/ocr/ucc-3-102-subject-matter-regarding-instruments.md</sub>
 - https://www.law.cornell.edu/ucc/3/3-104  
@@ -669,8 +697,12 @@ Law lookups (Cornell LII first for the Legal side, uscode.house.gov, govinfo.gov
   <sub>from: legal-de-facto/saved/acts/link-only/without-recourse-definition.md</sub>
 - https://www.legislation.gov.uk/aep/Cha2/18-19/11  
   <sub>from: lawful-de-jure/findings/KEY-TERMS-trustee-beneficiary-de-jure.md, lawful-de-jure/saved/2026-12-06-private-cestui-que-vie-act-1666.md, lawful-de-jure/saved/acts/cestui-que-vie-act-1666.txt +1 more</sub>
+- https://www.legislation.gov.uk/aep/Cha2/18-19/11/contents  
+  <sub>from: legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md</sub>
 - https://www.legislation.gov.uk/ukpga/Vict/45-46/61  
-  <sub>from: legal-de-facto/saved/acts/bills-of-exchange-act-1882-uk.txt</sub>
+  <sub>from: legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-1882-UK.md</sub>
+- https://www.legislation.gov.uk/ukpga/Vict/45-46/61/data.xml  
+  <sub>from: legal-de-facto/sources/BILLS-OF-EXCHANGE-ACT-1882-UK.md</sub>
 - https://logeion.uchicago.edu/  
   <sub>from: START-HERE.md</sub>
 - https://www.perseus.tufts.edu/hopper/  

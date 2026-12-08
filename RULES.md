@@ -48,4 +48,15 @@ Use Firecrawl on these to look up laws quickly. Most statute and definition prin
 - Federal and state codes (statutes, CFR, UCC) belong on the Legal (de facto) side (the founder, Dec 6, 2026).
 - The U.S. Constitution is filed on both sides. The King James Version Bible goes on the Lawful side only (the founder, Dec 6, 2026). The full numbered rule list is in START-HERE.md, under "the founder's rules".
 
+## Updates aligned with START-HERE (Dec 7, 2026)
+The full numbered rules (1–31 and sub-notes) remain in START-HERE.md. These later decisions are recorded here so this page stays in agreement with that list:
+- Disclaimer (once at the top, exact wording): "For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot."
+- Purpose wording (synced to the public README, Dec 7, 2026): know the law well yourself, and know the right legal and lawful words and definitions thereof; answers should be practical and plain-spoken about what one could potentially say, write and file, and in which capacity(ies) therein.
+- Lookups by side: Legal side, Cornell LII (law.cornell.edu) first, then uscode.house.gov, govinfo.gov and archives.gov. Lawful side Bible lookups, Bible Hub Interlinear first (rule 29). Maxims and trust law: Matisse, Brandon and Gibson. The Williams & Williams firm URL is https://www.williamsandwilliamslawfirm.com/. Official Instagram for Amyr Samah El is @amyr_law.
+- Matisse Academy / Amyr Samah El: Lawful side only. Brandon Joe Williams: both sides (same link list in each side's sources/BJW-LINKS.md).
+- Black's Law Dictionary: Legal side only; all six text editions (1st–6th) are in the private wiki. The public-domain 1st and 2nd go in the public version; later editions are links only there.
+- Cestui Que Vie Act 1666 and Mansa Mahatha / Hood Consumer Advisors: Legal side (`legal-de-facto/sources/CESTUI-QUE-VIE-AND-HCA.md`); earlier Lawful-side notes stay and point there.
+- KJV is the only English Bible. Original-language texts on the Lawful side: Septuagint (Swete Greek), Textus Receptus (Stephanus 1550 / Scrivener 1894), Hebrew Masoretic / UXLC (Westminster/Leningrad), and the Ethiopian broader 88-book canon pieces.
+- Public GitHub release of the scrubbed template is live at the public ANDW GitHub repository (Dec 7, 2026).
+
 - Federal Rules of Civil Procedure (official pamphlet, December 1, 2025, full text), Canada's Bills of Exchange Act (R.S.C. 1985, c. B-4, full official consolidation), the UK Bills of Exchange Act 1882 (full revised text, Open Government Licence), and UCC Article 3 (section headings and a Cornell LII link only): Legal side, in `legal-de-facto/sources/` and `legal-de-facto/saved/acts/` (the founder, December 7, 2026).
