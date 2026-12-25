@@ -1,6 +1,6 @@
 # American National Data Wiki (ANDW)
 
-For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot. (Storage is the responsibility of each user or modifier.)
+For entertainment, education, and research purposes only. Do your own research. If you don't have the capacity to operate in the legal and lawful yourself, then this may be a pointless endeavor with just a bot. (Storage is the responsibility of each user or modifier.) Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.
 
 ## What this is
 The ANDW is a template "wiki brain" for a Grok bot (or any AI) that helps a person learn American law and to know the right legal and lawful words and definitions thereof. It was framed by a human being in the United States, with a libertarian, self-reliant goal: practical, plain-spoken answers about what one could potentially say, write and file, and in which capacity(ies) therein.
