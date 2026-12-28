@@ -49,4 +49,6 @@ Everything linked rather than copied belongs to its creators. Please respect the
 - Fixed: the Cestui Que Vie Act 1666 wording now says "lessors and reversioners."
 - Indexes, rules and the decisions log updated to match.
 
+- 1.1 update (December 27, 2026): a comparison of the existing Eagle Eye Down chart with what was found, a current chart by Brandon Joe Williams, the "Constitutional v. 14th Amendment Protections and Obligations" Flowchart, Version 68. The full chart and the comparison note are at `lawful-de-jure/saved/founding/constitutional-v-14th-amendment-flowchart-version-68.md` (both sides).
+
 Full notes: [CHANGELOG.md](CHANGELOG.md)

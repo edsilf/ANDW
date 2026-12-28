@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1 update (2026-12-27)
+
+Comparison update: the existing Eagle Eye Down chart compared with what was found, a current chart by Brandon Joe Williams, the "Constitutional v. 14th Amendment Protections and Obligations" Flowchart, Version 68 (released 7/25/26).
+
+- Full-resolution chart (one copy, both sides): `lawful-de-jure/saved/founding/constitutional-v-14th-amendment-flowchart-version-68.png`
+- Comparison note to Eagle Eye Down: `lawful-de-jure/saved/founding/constitutional-v-14th-amendment-flowchart-version-68.md`, with a Legal-side pointer at `legal-de-facto/saved/founding/constitutional-v-14th-amendment-flowchart-version-68.md`
+- `HOME.md` and `decisions.md` note the addition.
+
 ## 1.1 (2026-12-08)
 
 The founder talked with the wiki about topics of his choosing to set up a framework for its future note-taking. This release archives the results of those conversations, so anyone can load the template into their own bot and continue from here.
